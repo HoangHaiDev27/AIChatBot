@@ -1,0 +1,77 @@
+# Môi trường và Bảo mật
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Thư mục chứa dữ liệu tĩnh hoặc model
+BackEnd/data/*.pdf
+!BackEnd/data/.gitkeep
+
+# Môi trường ảo (Virtualenv)
+venv/
+venv.bak/
+.venv/
+env/
+env.bak/
+ENV/
+*.virtualenv
+
+# Frontend (Node.js/React)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store
+
+# Thư mục build FE
+FrontEnd/dist/
+dist-ssr/
+*.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# IDEs (VSCode, PyCharm)
+.idea/
+.vscode/
+
+# Docker
+.docker/
+docker-compose.override.yml
